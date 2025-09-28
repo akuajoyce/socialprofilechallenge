@@ -9,23 +9,23 @@ function App() {
   return (
     <>
      <div className='bg-gray-900 min-h-screen flex justify-center items-center text-center  font-[inter] text-white'>
-         <section className='bg-gray-800 h-[65vh] rounded-2xl p-6'>
+         <section className='bg-gray-800 max-w-sm rounded-2xl p-6'>
          
-           <img className=' h-[10vh] w-[60px] ml-[5rem] rounded-4xl mt-[10px]' src={avatar}alt="Avatar" />
+           <img className=' h-[10vh] w-[60px] mx-auto rounded-full mt-[10px]' src={avatar}alt="Avatar" />
         
           
             <h1 className='text-2xl '>Jessica Randall</h1>
 
-            <p className='text-[#daff61] text-[14px]'>From United Kingdom</p>
+            <p className='text-[#b9e91a] text-[14px]'>From United Kingdom</p>
 
-            <p className='text-[14px] mt-4'>Frontend Mentor and Avid Reader</p>
+            <p className='text-[14px] space-y-2'>Frontend Mentor and Avid Reader</p>
 
-           <div className='flex flex-col'>
-             <button  className='bg-gray-700 p-1 mt-3 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#daff61]'>Github</button>
-             <button className='bg-gray-700 p-1 mt-2 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#daff61]' >Front-end Mentor</button>
-             <button className='bg-gray-700 p-1 mt-2 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#daff61]'>Linkedin</button>
-             <button className='bg-gray-700 p-1 mt-2 rounded-5px text-[14px] hover:cursor-pointer hover:bg-[#daff61]'>Twitter</button>
-             <button className='bg-gray-700 p-1 mt-2 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#daff61]'>Instagram</button>
+           <div className='flex flex-col space-y-2'>
+             <button  className='bg-gray-700 py-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a] hover:text-black'>Github</button>
+             <button className='bg-gray-700 p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]' >Front-end Mentor</button>
+             <button className='bg-gray-700 p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]'>Linkedin</button>
+             <button className='bg-gray-700 p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]'>Twitter</button>
+             <button className='bg-gray-700 p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]'>Instagram</button>
            </div>
 
           
