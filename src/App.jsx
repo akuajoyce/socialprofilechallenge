@@ -8,8 +8,8 @@ function App() {
 
   return (
     <>
-     <div className='bg-gray-900 min-h-screen flex justify-center items-center text-center  font-[inter] text-white'>
-         <section className='bg-gray-800 max-w-sm rounded-2xl p-6'>
+     <div className='bg-black min-h-screen flex justify-center items-center text-center  font-[inter] text-white'>
+         <section className='bg-[#242121] max-w-sm rounded-2xl p-6'>
          
            <img className=' h-[10vh] w-[60px] mx-auto rounded-full mt-[10px]' src={avatar}alt="Avatar" />
         
@@ -21,11 +21,11 @@ function App() {
             <p className='text-[14px] space-y-2'>Frontend Mentor and Avid Reader</p>
 
            <div className='flex flex-col space-y-2'>
-             <button  className='bg-gray-700 py-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a] hover:text-black'>Github</button>
-             <button className='bg-gray-700 p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]' >Front-end Mentor</button>
-             <button className='bg-gray-700 p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]'>Linkedin</button>
-             <button className='bg-gray-700 p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]'>Twitter</button>
-             <button className='bg-gray-700 p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]'>Instagram</button>
+             <button  className='bg-[#383434] py-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a] hover:text-black'>Github</button>
+             <button className='bg-[#383434] p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]' >Front-end Mentor</button>
+             <button className='bg-[#383434] p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]'>Linkedin</button>
+             <button className='bg-[#383434] p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]'>Twitter</button>
+             <button className='bg-[#383434] p-1 rounded-[5px] text-[14px] hover:cursor-pointer hover:bg-[#b9e91a]'>Instagram</button>
            </div>
 
           
